@@ -26,7 +26,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Functions / algorithms, APIs
     * Data types, bases
     * Objects
-    * Debugging / troubleshooting
+    * Debugging / troubleshooting (should apply to hardware and networking as well)
     * FOSS
 * Programming languages and tools
     * Python
