@@ -48,6 +48,9 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
 * Cell phones
     * Make Android app
     * Again, compare components to PC, RPi
+* Networking
+    * Layers
+    * Applications like http, email
 * Server applications
     * Websites
         * Learn HTML
