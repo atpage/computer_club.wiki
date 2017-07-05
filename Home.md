@@ -66,3 +66,6 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
 * Plotting / analyzing sensor data
 * Text/code to speech, or vice versa
 * Robotics, LEGO, ...
+* Blinking Arduino
+* Make a web page
+* Make a web server
