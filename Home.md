@@ -6,14 +6,16 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
 
 ## Suggested topics
 
-* Hardware: Build a PC, discussing:
-    * Case and cooling
-    * Power supply
-    * Motherboard
-    * CPU
-    * RAM
-    * Storage (HDD, SSD, DVD, ...)
-    * Expansion cards (video, sound, network, ...)
+* Hardware:
+    * Build a PC, discussing:
+        * Case and cooling
+        * Power supply
+        * Motherboard
+        * CPU
+        * RAM
+        * Storage (HDD, SSD, DVD, ...)
+        * Expansion cards (video, sound, network, ...)
+    * Troubleshooting
 * Operating systems:
     * Install Windows and Linux
     * Explain role of BIOS
@@ -26,7 +28,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Functions / algorithms, APIs
     * Data types, bases
     * Objects
-    * Debugging / troubleshooting (should apply to hardware and networking as well)
+    * Debugging / troubleshooting
     * FOSS
 * Programming languages and tools
     * Python
@@ -51,6 +53,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
 * Networking
     * Layers
     * Applications like http, email
+    * Troubleshooting
 * Server applications
     * Websites
         * Learn HTML
