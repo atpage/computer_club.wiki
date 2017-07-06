@@ -21,7 +21,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Explain role of BIOS
 * Security: basic concepts / best practices
     * OS passwords and file permissions
-    * Encryption
+    * Encryption ( https://www.khanacademy.org/computing/computer-science/cryptography ? )
     * Website passwords
     * WiFi modes
     * Watch Tiger Team, discuss what businesses needed to improve?
@@ -55,9 +55,10 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Layers
     * Applications like http, email
     * Troubleshooting
+    * https://www.khanacademy.org/computing/computer-science/internet-intro ?
 * Server applications
     * Websites
-        * Learn HTML
+        * Learn HTML.  Khan Academy has HTML/CSS/JS/SQL stuff.
         * Set up Apache, host HTML page
     * Chat server?  Mumble?
     * Talk about VPS providers
