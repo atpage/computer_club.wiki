@@ -35,7 +35,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Python
     * Scratch?  It's really for younger kids.
     * Github
-    * IDEs (for Python, try Jupyter, Eclipse)
+    * IDEs (for Python, try Jupyter, Eclipse, Spyder, ...)
 * Robotics
     * Raspberry Pi
         * Point out all the components (e.g. CPU, storage) vs. desktop PC
