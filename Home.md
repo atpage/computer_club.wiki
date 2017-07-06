@@ -24,6 +24,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Encryption
     * Website passwords
     * WiFi modes
+    * Watch Tiger Team, discuss what businesses needed to improve?
 * Programming concepts
     * Functions / algorithms, APIs
     * Data types, bases
