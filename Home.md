@@ -56,6 +56,7 @@ The wiki will basically be a scratchpad of the topics we cover, with links to re
     * Applications like http, email
     * Troubleshooting
     * https://www.khanacademy.org/computing/computer-science/internet-intro ?
+    * Set up a router+network
 * Server applications
     * Websites
         * Learn HTML.  Khan Academy has HTML/CSS/JS/SQL stuff.
