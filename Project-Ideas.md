@@ -7,7 +7,9 @@ Ideas based on kids' interest at first meeting:
     * hacking/cheating
     * tear down a playstation or other game console?  (Ben Heck?)
 * Basketball
-    * predict game outcomes?
+    * predict game outcomes
+    * ball tracker?
+    * https://www.wired.com/2014/10/faster-higher-stronger/
 
 Ideas from Mark and Alex:
 * Wearables
