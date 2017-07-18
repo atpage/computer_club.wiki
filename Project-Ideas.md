@@ -1,7 +1,7 @@
 Ideas based on kids' interest at first meeting:
 * Police stuff
     * scanner
-    * something with public data
+    * something with public data... crime map?
     * ...
 * Video games:
     * hacking/cheating
