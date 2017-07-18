@@ -10,7 +10,7 @@ Ideas based on kids' interest at first meeting:
     * predict game outcomes
     * ball tracker?
     * https://www.wired.com/2014/10/faster-higher-stronger/
-* http://code4puertorico.org/
+* Civic Hacking, e.g. http://code4puertorico.org/
 
 Ideas from Mark and Alex:
 * Wearables
