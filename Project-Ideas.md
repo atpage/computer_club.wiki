@@ -10,6 +10,13 @@ Ideas based on kids' interest at first meeting:
     * predict game outcomes
     * ball tracker?
     * https://www.wired.com/2014/10/faster-higher-stronger/
+    * Data sources:
+        * http://stats.nba.com/
+        * http://www.opensourcesports.com/basketball/
+        * https://web.archive.org/web/20161120133859/http://www.basketballgeek.com/data/
+        * https://web.archive.org/web/20170606144434/http://basketballvalue.com/downloads.php
+        * https://data.world/datasets/basketball
+        * https://datahub.io/dataset/nba-basketball-data-for-games-players-and-plays
 * Civic Hacking, e.g. http://code4puertorico.org/
 
 Ideas from Mark and Alex:
