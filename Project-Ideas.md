@@ -8,6 +8,7 @@ Ideas based on kids' interest at first meeting:
     * tear down a playstation or other game console?  (Ben Heck?)
 * Basketball
     * predict game outcomes
+    * predict player [stats, position, ...] based on things like age, height
     * ball tracker?
     * https://www.wired.com/2014/10/faster-higher-stronger/
     * Data sources:
