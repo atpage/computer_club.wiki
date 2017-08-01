@@ -1,0 +1,9 @@
+* Week 0 (2017-07-13):
+    * take apart PC
+    * get project ideas
+* Week 1 (2017-07-27):
+    * rebuild PC
+    * start taking apart DVD player
+    * get project ideas from new group
+* Week 2 (2017-08-03):
+    * TBD
