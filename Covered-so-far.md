@@ -6,4 +6,5 @@
     * start taking apart DVD player
     * get project ideas from new group
 * Week 2 (2017-08-03):
-    * TBD
+    * discussed game modding / hacking, picked some games to hack
+    * watched 1 episode of Tiger Team
