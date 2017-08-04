@@ -5,6 +5,10 @@ Ideas based on kids' interest at first meeting:
     * ...
 * Video games:
     * hacking/cheating
+        * https://play.google.com/store/apps/details?id=com.miniclip.eightballpool&hl=en
+        * https://play.google.com/store/apps/details?id=com.bitmango.go.wordcookies&hl=en
+        * https://play.google.com/store/apps/details?id=com.ea.game.maddenmobile15_row&hl=en
+        * https://play.google.com/store/apps/details?id=air.MSPMobile&hl=en
     * tear down a playstation or other game console?  (Ben Heck?)
 * Basketball
     * predict game outcomes
