@@ -1,8 +1,4 @@
-Ideas based on kids' interest at first meeting:
-* Police stuff
-    * scanner
-    * something with public data... crime map?
-    * ...
+Ideas based on kids' interest:
 * Video games:
     * hacking/cheating
         * https://play.google.com/store/apps/details?id=com.miniclip.eightballpool&hl=en
@@ -22,6 +18,10 @@ Ideas based on kids' interest at first meeting:
         * https://web.archive.org/web/20170606144434/http://basketballvalue.com/downloads.php
         * https://data.world/datasets/basketball
         * https://datahub.io/dataset/nba-basketball-data-for-games-players-and-plays
+* Police stuff
+    * scanner
+    * something with public data... crime map?
+    * ...
 * Civic Hacking, e.g. http://code4puertorico.org/
 
 Ideas from Mark and Alex:
