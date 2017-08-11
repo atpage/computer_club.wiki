@@ -8,3 +8,6 @@
 * Week 2 (2017-08-03):
     * discussed game modding / hacking, picked some games to hack
     * watched 1 episode of Tiger Team
+* Week 3 (2017-08-10):
+    * explain simple Word Cookies solver
+    * how to set up a wifi AP
