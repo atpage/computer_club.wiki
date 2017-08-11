@@ -28,6 +28,7 @@
     * Scratch?  It's really for younger kids.
     * Github
     * IDEs (for Python, try Jupyter, Eclipse, Spyder, ...)
+    * https://www.futurelearn.com/courses/object-oriented-principles ?
 * Robotics
     * Raspberry Pi
         * Point out all the components (e.g. CPU, storage) vs. desktop PC
