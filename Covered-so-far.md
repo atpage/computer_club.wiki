@@ -11,3 +11,5 @@
 * Week 3 (2017-08-10):
     * explain simple Word Cookies solver
     * how to set up a wifi AP
+* Week 4 (2017-08-17):
+    * TBD
