@@ -27,6 +27,7 @@ Ideas based on kids' interest:
 Ideas from Mark and Alex:
 * Wearables
 * Security system (motion, IR, door sensor, etc.)
+* Play with Tasker?
 * Time lapse camera
 * Make a GUI or web frontend for something
 * Plotting / analyzing sensor data
