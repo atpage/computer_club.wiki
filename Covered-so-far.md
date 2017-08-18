@@ -12,4 +12,6 @@
     * explain simple Word Cookies solver (using https://hacktivate.net)
     * how to set up a wifi AP
 * Week 4 (2017-08-17):
-    * TBD
+    * on whiteboard: some main Internet/network concepts like IP, DNS, WiFi.  analogies to USPS (name, address, routing, etc.)
+    * tried some command line tools like ping
+    * thought about hacking a game by modifying network traffic
