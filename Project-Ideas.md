@@ -23,6 +23,7 @@ Ideas based on kids' interest:
     * something with public data... crime map?
     * ...
 * Civic Hacking, e.g. http://code4puertorico.org/
+* Music (guitar?)
 
 Ideas from Mark and Alex:
 * Wearables
