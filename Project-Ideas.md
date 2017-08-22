@@ -35,5 +35,6 @@ Ideas from Mark and Alex:
 * Text/code to speech, or vice versa
 * Robotics, LEGO, ...
 * Blinking Arduino
+* Image manipulation as a programming intro
 * Make a web page, maybe for the club itself
 * Make a web server
