@@ -15,3 +15,5 @@
     * on whiteboard: some main Internet/network concepts like IP, DNS, WiFi.  analogies to USPS (name, address, routing, etc.)
     * tried some command line tools like ping
     * thought about hacking a game by modifying network traffic
+* Week 4 (2017-08-24):
+    * nobody showed.  played with image processing (edge detect)
