@@ -17,3 +17,5 @@
     * thought about hacking a game by modifying network traffic
 * Week 5 (2017-08-24):
     * nobody showed.  played with image processing (edge detect)
+* Week 6 (2017-08-31):
+    * TBD
