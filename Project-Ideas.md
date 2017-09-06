@@ -27,7 +27,7 @@ Ideas based on kids' interest:
 
 Ideas from Mark and Alex:
 * Wearables
-* Image processing: make instagram-like filters
+* Image processing: make instagram-like filters.  show this video: https://www.youtube.com/watch?v=c-SSu3tJ3ns
 * Security system (motion, IR, door sensor, etc.)
 * Play with Tasker?
 * Time lapse camera
