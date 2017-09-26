@@ -28,6 +28,7 @@
     * Scratch?  It's really for younger kids.
     * Github
     * IDEs (for Python, try Jupyter, Eclipse, Spyder, ...)
+    * anything from https://github.com/mikkokotila/jupyter4kids ?
     * https://www.futurelearn.com/courses/object-oriented-principles ?
 * Robotics
     * Raspberry Pi
