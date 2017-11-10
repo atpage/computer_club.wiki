@@ -6,6 +6,7 @@ Ideas based on kids' interest:
         * https://play.google.com/store/apps/details?id=com.ea.game.maddenmobile15_row&hl=en
         * https://play.google.com/store/apps/details?id=air.MSPMobile&hl=en
     * tear down a playstation or other game console?  (Ben Heck?)
+    * Minecraft
 * Basketball
     * predict game outcomes
     * predict player [stats, position, ...] based on things like age, height
@@ -24,6 +25,10 @@ Ideas based on kids' interest:
     * ...
 * Civic Hacking, e.g. http://code4puertorico.org/
 * Music (guitar?)
+* 3D printing (software: 3D Slash, Blender, ...?)
+* build a Polaroid camera
+* fixing a computer (e.g. one with viruses or broken hardware)
+* Tennis?
 
 Ideas from Mark and Alex:
 * Wearables
