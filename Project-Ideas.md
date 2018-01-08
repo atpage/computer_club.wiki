@@ -39,7 +39,7 @@ Ideas from Mark and Alex:
 * Make a GUI or web frontend for something
 * Plotting / analyzing sensor data
 * Text/code to speech, or vice versa
-* Robotics, LEGO, ...
+* Robotics, LEGO, https://opensourcerover.jpl.nasa.gov, ...
 * Blinking Arduino
 * Image manipulation as a programming intro
 * Make a web page, maybe for the club itself
