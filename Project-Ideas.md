@@ -32,8 +32,12 @@ Ideas based on kids' interest:
 
 Ideas from Mark and Alex:
 * Wearables
+* Magic mirror
+* PocketCHIP
+* https://opensourcerover.jpl.nasa.gov/#!/ ($2500)
 * Image processing: make instagram-like filters.  show this video: https://www.youtube.com/watch?v=c-SSu3tJ3ns
 * Security system (motion, IR, door sensor, etc.)
+* Mycroft / Picroft
 * Play with Tasker?
 * Time lapse camera
 * Make a GUI or web frontend for something
